@@ -1,1 +1,105 @@
-/* Write your CSS here */
+.team-card-item {
+  list-style: none;
+  background-size: cover;
+}
+
+.team-card-container {
+  background-image: linear-gradient(#ffffff33);
+  display: flex;
+  align-items: center;
+  border: 1px solid #ffffff;
+  border-radius: 5px;
+  width: 300px;
+  height: 130px;
+  margin: 10px;
+}
+
+.image {
+  width: 100px;
+  height: 100px;
+  padding: 10px;
+}
+
+.name {
+  font-size: 20px;
+  color: #ffffff;
+  padding: 10px;
+  text-align: center;
+}
+
+.link {
+  text-decoration: none;
+}
+
+/* Media queries for the below medium size devices */
+
+@media (max-width: 767px) {
+  .team-card-item {
+    list-style: none;
+    background-size: cover;
+  }
+
+  .team-card-container {
+    background-image: linear-gradient(#ffffff33);
+    display: flex;
+    align-items: center;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    width: 200px;
+    height: 100px;
+    margin: 10px;
+  }
+
+  .image {
+    width: 70px;
+    height: 70px;
+    padding: 5px;
+  }
+  .name {
+    font-size: 15px;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .link {
+    text-decoration: none;
+  }
+}
+
+/* Media queries for the above medium size devices */
+
+@media (min-width: 768px) {
+  .team-card-item {
+    list-style: none;
+    background-size: cover;
+  }
+
+  .team-card-container {
+    background-image: linear-gradient(#ffffff33);
+    display: flex;
+    align-items: center;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+    width: 300px;
+    height: 130px;
+    margin: 10px;
+  }
+
+  .image {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+  }
+
+  .name {
+    font-size: 20px;
+    color: #ffffff;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .link {
+    text-decoration: none;
+  }
+}

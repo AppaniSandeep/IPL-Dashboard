@@ -1,1 +1,121 @@
-/* Write your CSS here */
+* {
+  color: white;
+}
+
+.match-card-item {
+  list-style: none;
+  height: 500px;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  background-color: #0f172a;
+  background-size: cover;
+  border-radius: 10px;
+  margin: 20px;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.match-card-image {
+  height: 120px;
+  width: 120px;
+}
+
+.result {
+  font-size: 20px;
+}
+
+.f-innings {
+  font-size: 28px;
+}
+
+.s-innings {
+  font-size: 20px;
+}
+
+.match-status {
+  font-size: 28px;
+}
+
+/* Media queries for the below medium size devices */
+
+@media (max-width: 767px) {
+  .match-card-item {
+    list-style: none;
+    height: 300px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    background-color: #0f172a;
+    border-radius: 10px;
+    margin: 10px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .match-card-image {
+    height: 50px;
+    width: 60px;
+  }
+
+  .result {
+    font-size: 13px;
+  }
+
+  .f-innings {
+    font-size: 18px;
+  }
+
+  .s-innings {
+    font-size: 13px;
+  }
+
+  .match-status {
+    font-size: 18px;
+  }
+}
+
+/* Media queries for the above medium size devices */
+
+@media (min-width: 768px) {
+  .match-card-item {
+    list-style: none;
+    height: 500px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    background-color: #0f172a;
+    background-size: cover;
+    border-radius: 10px;
+    margin: 20px;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .match-card-image {
+    height: 120px;
+    width: 120px;
+  }
+
+  .result {
+    font-size: 20px;
+  }
+
+  .f-innings {
+    font-size: 28px;
+  }
+
+  .s-innings {
+    font-size: 20px;
+  }
+
+  .match-status {
+    font-size: 28px;
+  }
+}

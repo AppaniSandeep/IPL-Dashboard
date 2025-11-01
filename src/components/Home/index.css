@@ -1,6 +1,134 @@
-/* Write your CSS here */
+* {
+  font-family: 'Bree Serif';
+}
+
 .bg-container {
   background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
   background-size: cover;
-  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo-heading-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  align-self: center;
+}
+
+.logo {
+  height: 110px;
+  width: 80px;
+}
+
+.main-heading {
+  font-size: 80px;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.loder-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.teams-list {
+  display: flex;
+  flex-wrap: wrap;
+  background-color: transparent;
+  list-style: none;
+  align-items: center;
+  justify-content: center;
+  width: 700px;
+}
+
+/* Media queries for below medium screen devices */
+
+@media screen and (max-width: 767px) {
+  .bg-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo-heading-card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    align-self: center;
+  }
+
+  .logo {
+    height: 60px;
+    width: 50px;
+  }
+
+  .main-heading {
+    font-size: 45px;
+    color: #ffffff;
+    font-weight: bold;
+  }
+
+  .teams-list {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: transparent;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    width: 600px;
+  }
+}
+
+/* Media queries for above medium screen devices */
+
+@media screen and (min-width: 768px) {
+  .bg-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo-heading-card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    align-self: center;
+  }
+
+  .logo {
+    height: 110px;
+    width: 80px;
+  }
+
+  .main-heading {
+    font-size: 80px;
+    color: #ffffff;
+    font-weight: bold;
+  }
+
+  .loder-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .teams-list {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: transparent;
+    list-style: none;
+    align-items: center;
+    justify-content: center;
+    width: 700px;
+  }
 }

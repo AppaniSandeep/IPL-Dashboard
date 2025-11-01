@@ -1,11 +1,50 @@
-/* Write your CSS here */
 .not-found-container {
   background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
   height: 100vh;
   background-size: cover;
   text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .heading {
   color: white;
+}
+
+/* Media queries for the below medium size devices */
+
+@media (max-width: 767px) {
+  .not-found-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-sm-bg.png');
+    height: 100vh;
+    background-size: cover;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .heading {
+    color: white;
+    font-size: 20px;
+  }
+}
+
+/* Media queries for the above medium size devices */
+
+@media (min-width: 768px) {
+  .not-found-container {
+    background-image: url('https://assets.ccbp.in/frontend/react-js/ipl-dashboard-lg-bg.png');
+    height: 100vh;
+    background-size: cover;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .heading {
+    color: white;
+  }
 }

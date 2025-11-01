@@ -1,23 +1,30 @@
-// Write your code here
+import './index.css'
+
 const MatchCard = props => {
   const {matchCardDetails} = props
   const {
-    match_status,
-    second_innings,
-    first_innings,
-    competing_team,
-    competing_team_logo,
+    matchStatus,
+    competingTeam,
+    competingTeamLogo,
     result,
   } = matchCardDetails
-
   return (
-    <li>
-      <img src={competing_team_logo} alt={`competing team ${competing_team}`} />
-      <p>{result}</p>
-      <p>{first_innings}</p>
-      <p>{second_innings}</p>
-      <p>{match_status}</p>
+    <li className="match-card-item">
+      <img
+        className="match-card-image"
+        src={competingTeamLogo}
+        alt={`competing team ${competingTeam}`}
+      />
+      <p className="f-innings">{competingTeam}</p>
+      <p className="result">{result}</p>
+      <p
+        className="match-status"
+        style={matchStatus === 'Won' ? {color: '#18ed66'} : {color: '#e31a1a'}}
+      >
+        {matchStatus}
+      </p>
     </li>
   )
 }
+
 export default MatchCard

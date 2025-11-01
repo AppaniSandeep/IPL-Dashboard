@@ -1,4 +1,3 @@
-// Write your code here
 import {Component} from 'react'
 
 import Loader from 'react-loader-spinner'
@@ -30,21 +29,25 @@ class Home extends Component {
     const {teamsData, isLoading} = this.state
     return (
       <div className="bg-container">
-        <img
-          src="https://assets.ccbp.in/frontend/react-js/ipl-logo-img.png"
-          alt="ipl logo"
-        />
-        <h1>IPL Dashboard</h1>
+        <div className="logo-heading-card">
+          <img
+            className="logo"
+            src="https://assets.ccbp.in/frontend/react-js/ipl-logo-img.png"
+            alt="ipl logo"
+          />
+          <h1 className="main-heading">IPL Dashboard</h1>
+        </div>
+
         {isLoading ? (
-          <div data-testid="loader">
+          <div className="loder-container" data-testid="loader">
             <Loader type="Oval" color="#ffffff" height={50} width={50} />
           </div>
         ) : (
-          <div>
+          <ul className="teams-list">
             {teamsData.map(eachItem => (
               <TeamCard key={eachItem.id} team={eachItem} />
             ))}
-          </div>
+          </ul>
         )}
       </div>
     )

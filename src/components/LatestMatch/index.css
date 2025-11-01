@@ -1,1 +1,141 @@
-/* Write your CSS here */
+.latest-match-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #0f172a;
+  background-size: cover;
+  border-radius: 10px;
+  color: white;
+  margin-top: -40px;
+}
+
+.left-content-card {
+  padding-left: 20px;
+  width: 200px;
+}
+
+.competing-logo {
+  height: 180px;
+  width: 170px;
+}
+
+.competing-team {
+  font-size: 28px;
+}
+
+.right-content-card {
+  text-align: right;
+  padding-right: 20px;
+}
+
+.value {
+  font-size: 15px;
+}
+
+.right-side-tags {
+  font-size: 18px;
+}
+
+/* Media queries for below medium size devices */
+
+@media (max-width: 767px) {
+  .latest-match-container {
+    display: none;
+  }
+
+  .container-sm {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: #0f172a;
+    background-size: cover;
+    border-radius: 10px;
+    color: white;
+    margin-top: -40px;
+  }
+
+  .top-content-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 450px;
+    margin-left: 10px;
+  }
+
+  .sub-card {
+    padding: 10px;
+  }
+  .competing-team {
+    font-size: 25px;
+  }
+
+  .competing-logo-sm {
+    height: 90px;
+    width: 80px;
+  }
+
+  .line {
+    margin: 10px;
+    border: 2px solid #475569;
+    width: 90%;
+  }
+
+  .value {
+    font-size: 12px;
+  }
+
+  .right-side-tags {
+    font-size: 15px;
+  }
+
+  .bottom-content-card {
+    padding: 10px;
+    margin-left: 10px;
+  }
+}
+
+/* Media queries for the above medium devices */
+
+@media (min-width: 768px) {
+  .latest-match-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0f172a;
+    background-size: cover;
+    border-radius: 10px;
+    color: white;
+    margin-top: -40px;
+  }
+
+  .left-content-card {
+    padding-left: 20px;
+    width: 200px;
+  }
+
+  .competing-logo-medium {
+    height: 180px;
+    width: 170px;
+  }
+
+  .competing-team {
+    font-size: 28px;
+  }
+
+  .right-content-card {
+    text-align: right;
+    padding-right: 20px;
+  }
+
+  .value {
+    font-size: 15px;
+  }
+
+  .right-side-tags {
+    font-size: 18px;
+  }
+
+  .container-sm {
+    display: none;
+  }
+}

@@ -1,1 +1,152 @@
-/* Write your CSS here */
+.team-matches-bg-container {
+  background-size: auto;
+}
+
+.rcb {
+  background-image: linear-gradient(to bottom, #a4261d, #1e293b, #0f172a);
+}
+
+.kkr {
+  background-image: linear-gradient(to bottom, #4f5db0, #5755a7, #1e293b);
+}
+
+.kxp {
+  background-image: linear-gradient(to bottom, #d91c1f, #a4261d, #1e293b);
+}
+
+.csk {
+  background-image: linear-gradient(to bottom, #f7db00, #13418b, #1e293b);
+}
+
+.rr {
+  background-image: linear-gradient(to bottom, #da237b, #a4261d, #1e293b);
+}
+
+.mi {
+  background-image: linear-gradient(to bottom, #13418b, #5755a7, #1e293b);
+}
+
+.sh {
+  background-image: linear-gradient(to bottom, #f26d22, #a4261d, #1e293b);
+}
+
+.dc {
+  background-image: linear-gradient(to bottom, #5755a7, #4f5db0, #1e293b);
+}
+
+.match-details-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.banner-image {
+  height: 100%;
+  width: 90%;
+  border-radius: 10px;
+  margin: 40px;
+}
+
+.latest-matches-heading {
+  font-size: 20px;
+  color: white;
+  margin-left: 40px;
+}
+
+.latest-match-card {
+  height: 300px;
+  width: 90%;
+  border-radius: 10px;
+  margin: 40px;
+}
+
+.recent-matches-list {
+  list-style: none;
+  margin: 20px;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* Media queries for the below medium size devices */
+
+@media (max-width: 767px) {
+  .team-matches-bg-container {
+    background-size: auto;
+  }
+
+  .match-details-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .banner-image {
+    height: 70%;
+    width: 90%;
+    border-radius: 10px;
+    margin: 25px;
+    background-size: cover;
+  }
+
+  .latest-matches-heading {
+    font-size: 17px;
+    color: white;
+    margin-left: 25px;
+    margin-top: -10px;
+  }
+
+  .latest-match-card {
+    height: 100%;
+    width: 95%;
+    border-radius: 10px;
+    margin: 25px;
+    padding-top: 20px;
+    margin-bottom: 10px;
+  }
+
+  .recent-matches-list {
+    list-style: none;
+    background-size: cover;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+  }
+}
+
+/* Media queries for the above medium size devices */
+
+@media (min-width: 768px) {
+  .team-matches-bg-container {
+    background-size: cover;
+  }
+
+  .match-details-container {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .banner-image {
+    height: 100%;
+    width: 90%;
+    border-radius: 10px;
+    margin: 40px;
+  }
+
+  .latest-matches-heading {
+    font-size: 20px;
+    color: white;
+    margin-left: 40px;
+  }
+
+  .latest-match-card {
+    height: 300px;
+    width: 90%;
+    border-radius: 10px;
+    margin: 40px;
+  }
+
+  .recent-matches-list {
+    list-style: none;
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+}

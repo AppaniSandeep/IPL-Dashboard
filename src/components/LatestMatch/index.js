@@ -1,40 +1,71 @@
-// Write your code here
+import './index.css'
+
 const LatestMatch = props => {
   const {latestMatchDetails} = props
   const {
     umpires,
     result,
-    man_of_the_match,
+    manOfTheMatch,
     date,
     venue,
-    competing_team,
-    competing_team_logo,
-    first_innings,
-    second_innings,
+    competingTeam,
+    competingTeamLogo,
+    firstInnings,
+    secondInnings,
   } = latestMatchDetails
 
   return (
-    <div>
-      <div>
-        <p>{competing_team}</p>
-        <p>{date}</p>
-        <p>{venue}</p>
-        <p>{result}</p>
+    <>
+      <div className="latest-match-container">
+        <div className="left-content-card">
+          <p className="competing-team">{competingTeam}</p>
+          <p>{date}</p>
+          <p className="value">{venue}</p>
+          <p className="value">{result}</p>
+        </div>
+        <img
+          className="competing-logo"
+          src={competingTeamLogo}
+          alt={`latest match ${competingTeam}`}
+        />
+        <div className="right-content-card">
+          <p className="right-side-tags">First Innings</p>
+          <p className="value">{firstInnings}</p>
+          <p className="right-side-tags">Second Innings</p>
+          <p className="value">{secondInnings}</p>
+          <p className="right-side-tags">Man Of The Match</p>
+          <p className="value">{manOfTheMatch}</p>
+          <p className="right-side-tags">Umpires</p>
+          <p className="value">{umpires}</p>
+        </div>
       </div>
-      <div>
-        <img src={competing_team_logo} alt={`latest match ${competing_team}`} />
+      <div className="container-sm">
+        <div className="top-content-card">
+          <div className="sub-card">
+            <p className="competing-team">{competingTeam}</p>
+            <p>{date}</p>
+            <p className="value">{venue}</p>
+            <p className="value">{result}</p>
+          </div>
+          <img
+            className="competing-logo-sm"
+            src={competingTeamLogo}
+            alt={`latest match ${competingTeam}`}
+          />
+        </div>
+        <hr className="line" />
+        <div className="bottom-content-card">
+          <p className="right-side-tags">First Innings</p>
+          <p className="value">{firstInnings}</p>
+          <p className="right-side-tags">Second Innings</p>
+          <p className="value">{secondInnings}</p>
+          <p className="right-side-tags">Man Of The Match</p>
+          <p className="value">{manOfTheMatch}</p>
+          <p className="right-side-tags">Umpires</p>
+          <p className="value">{umpires}</p>
+        </div>
       </div>
-      <div>
-        <p>First Innings</p>
-        <p>{first_innings}</p>
-        <p>Second Innings</p>
-        <p>{second_innings}</p>
-        <p>Man Of The Match</p>
-        <p>{man_of_the_match}</p>
-        <p>Umpires</p>
-        <p>{umpires}</p>
-      </div>
-    </div>
+    </>
   )
 }
 export default LatestMatch
